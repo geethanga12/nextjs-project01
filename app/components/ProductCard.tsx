@@ -3,7 +3,8 @@ import AddToCart from "./AddToCart";
 
 const ProductCard = () => {
   return (
-    <div>
+    <div
+      className="btn btn-soft btn-success">
       <AddToCart />
     </div>
   );
